@@ -1,250 +1,139 @@
 <div align="center">
-  
-# 👋 Hi, I'm Chinmay Jha
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Web+Developer;Creative+Problem+Solver;UI%2FUX+Enthusiast;Open+Source+Contributor)](https://git.io/typing-svg)
-
-<p align="center">
-  <em>Passionate student and web developer from India 🇮🇳</em><br>
-  <em>Creating digital wonders, one line of code at a time ✨</em>
-</p>
-
-[![Website](https://img.shields.io/badge/Website-chinmayjha.github.io-4B0082?style=for-the-badge&logo=google-chrome&logoColor=white)](https://chinmayjha.github.io)
-[![Email](https://img.shields.io/badge/Email-chinmayjha2021@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chinmayjha2021@gmail.com)
-[![Twitter](https://img.shields.io/badge/Twitter-@itschinmayjha-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/itschinmayjha)
-[![Telegram](https://img.shields.io/badge/Telegram-@chinmayjha-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/chinmayjha)
-[![CodePen](https://img.shields.io/badge/CodePen-itschinmayjha-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/itschinmayjha)
-
-![Profile Views](https://komarev.com/ghpvc/?username=chinmayjha&label=Profile%20Views&color=6366f1&style=for-the-badge)
-
-</div>
-
----
-
-## 🚀 About Me
-
-```javascript
-const Chinmay = {
-    location: "India 🇮🇳",
-    role: "Full Stack Web Developer",
-    education: "Computer Science Student",
-    passions: ["Web Development", "UI/UX Design", "Open Source"],
-    currentFocus: "Building responsive and beautiful web applications",
-    funFact: "Every line of code is a brushstroke on the canvas of innovation",
-    lifePhilosophy: "Code with passion, create with purpose",
-    availability: "Open for collaborations and exciting projects"
-};
-```
-
-## 💻 Tech Stack
-
-<div align="center">
-
-### 🎨 Frontend Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### ⚙️ Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🛠️ Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-</div>
-
-## 🌟 Featured Projects
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">🎲 Random Number Generator</h3>
-<div align="center">
-<a href="https://github.com/chinmayjha/Random-Number-Generator" target="_blank">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=chinmayjha&repo=Random-Number-Generator&theme=tokyonight&hide_border=true" alt="Random Number Generator"/>
-</a>
-<p><strong>HTML, CSS, JavaScript</strong> - A modern, responsive web application for generating random numbers with a beautiful interface</p>
-</div>
-</td>
-<td width="50%">
-<h3 align="center">🌤️ Weather App</h3>
-<div align="center">
-<a href="https://github.com/chinmayjha/Weather-App" target="_blank">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=chinmayjha&repo=Weather-App&theme=tokyonight&hide_border=true" alt="Weather App"/>
-</a>
-<p><strong>HTML, CSS, JavaScript</strong> - Modern weather application UI with clean design and responsive layout</p>
-</div>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<h3 align="center">⏱️ Aesthetic Stopwatch</h3>
-<div align="center">
-<a href="https://github.com/chinmayjha/Aesthetic-Stopwatch" target="_blank">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=chinmayjha&repo=Aesthetic-Stopwatch&theme=tokyonight&hide_border=true" alt="Aesthetic Stopwatch"/>
-</a>
-<p><strong>HTML, CSS, JavaScript</strong> - Beautiful glassmorphic stopwatch with lap tracking and custom themes</p>
-</div>
-</td>
-<td width="50%">
-<h3 align="center">🎵 Lyrics Card Generator</h3>
-<div align="center">
-<a href="https://github.com/chinmayjha/LyricsCard" target="_blank">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=chinmayjha&repo=LyricsCard&theme=tokyonight&hide_border=true" alt="LyricsCard"/>
-</a>
-<p><strong>HTML, CSS, JavaScript</strong> - Create stunning Spotify-style lyrics cards with cutting-edge design</p>
-</div>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<h3 align="center">🎮 Fan Simulator Game</h3>
-<div align="center">
-<a href="https://github.com/chinmayjha/Fan-Simulator-Game" target="_blank">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=chinmayjha&repo=Fan-Simulator-Game&theme=tokyonight&hide_border=true" alt="Fan Simulator"/>
-</a>
-<p><strong>JavaScript, HTML, CSS</strong> - An interactive and fun ceiling fan simulation game</p>
-</div>
-</td>
-<td width="50%">
-<h3 align="center">🧭 Responsive Navigation Bar</h3>
-<div align="center">
-<a href="https://github.com/chinmayjha/Responsive-navigation-bar" target="_blank">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=chinmayjha&repo=Responsive-navigation-bar&theme=tokyonight&hide_border=true" alt="Responsive Nav"/>
-</a>
-<p><strong>HTML, CSS, JavaScript</strong> - Navigation bar with mobile and Day/Night mode support</p>
-</div>
-</td>
-</tr>
-</table>
-
-### 🔥 More Cool Projects
-[![Netflix Clone](https://img.shields.io/badge/Netflix_Login_Clone-E50914?style=for-the-badge&logo=netflix&logoColor=white)](https://github.com/chinmayjha/Netflix-login-page-clone)
-[![Google Clone](https://img.shields.io/badge/Google_Clone-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://github.com/chinmayjha/Google-clone)
-[![Technoblade Tribute](https://img.shields.io/badge/Technoblade_Tribute-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://github.com/chinmayjha/Technoblade-Tribute)
-[![Live Time](https://img.shields.io/badge/Live_Time_Display-00C7B7?style=for-the-badge&logo=clockify&logoColor=white)](https://github.com/chinmayjha/Live-time)
-
-<a href="https://github.com/chinmayjha?tab=repositories" target="_blank">
-<img src="https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View All Repositories"/>
+<a href="https://chinmayjha.tech">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="Chinmay Jha | Developer and Builder from India" src="./assets/banner-dark.svg" width="100%">
+  </picture>
 </a>
 
-</div>
+<br><br>
 
-## 📝 Latest Blog Posts
-
-<div align="center">
-
-### ✨ Recent Articles from My Blog
-
-<div align="left" style="margin: 0 auto; max-width: 800px;">
-
-<!-- BLOG-POST-LIST:START -->- 📝 <a href="https://chinmayjha.github.io/blog/agentic-ai-future-coding/">Agentic AI &amp; the Future of Coding: When Software Becomes the Decision Maker</a><br>- 📝 <a href="https://chinmayjha.github.io/blog/software-development-trends-2025/">Top Software Development Trends in 2025: What You Can&#39;t Ignore</a><br>- 📝 <a href="https://chinmayjha.github.io/blog/hardware-scaling-ai-era/">Hardware Scaling in the AI Era: From More Transistors to Smart Chips</a><br>- 📝 <a href="https://chinmayjha.github.io/blog/vibe-coding-prompt-engineering/">Vibe Coding, Prompt Engineering &amp; the New Ways to Write Software</a><br>- 📝 <a href="https://chinmayjha.github.io/blog/cloud-to-edge-architecture/">From Cloud to Edge: Software Architecture for Low Latency &amp; Real-Time Systems</a><br><!-- BLOG-POST-LIST:END -->
+<a href="https://chinmayjha.tech"><img src="https://img.shields.io/badge/Website-chinmayjha.tech-0E1730?style=for-the-badge&logo=safari&logoColor=E6B04A" alt="Website"></a>
+<a href="https://www.linkedin.com/in/i-chinmayjha/"><img src="https://img.shields.io/badge/LinkedIn-Chinmay_Jha-0E1730?style=for-the-badge&logo=linkedin&logoColor=A7C3DF" alt="LinkedIn"></a>
+<a href="https://x.com/itschinmayjha"><img src="https://img.shields.io/badge/X-@itschinmayjha-0E1730?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X"></a>
+<a href="https://discord.com/users/750632945064345681"><img src="https://img.shields.io/badge/Discord-Chinmay-0E1730?style=for-the-badge&logo=discord&logoColor=A7C3DF" alt="Discord"></a>
+<a href="https://t.me/chinmayjha"><img src="https://img.shields.io/badge/Telegram-@chinmayjha-0E1730?style=for-the-badge&logo=telegram&logoColor=A7C3DF" alt="Telegram"></a>
+<a href="mailto:contact@chinmayjha.tech"><img src="https://img.shields.io/badge/Email-contact@chinmayjha.tech-B01E2F?style=for-the-badge&logo=maildotru&logoColor=FFFFFF" alt="Email"></a>
 
 </div>
 
 <br>
 
-[![Blog](https://img.shields.io/badge/Read_More_on_My_Blog-chinmayjha.github.io-6366F1?style=for-the-badge&logo=hashnode&logoColor=white)](https://chinmayjha.github.io/blog)
+### About
 
-</div>
+Started writing code at 11 during the 2020 lockdown. First it was basic web pages and Discord bots with friends, then freelancing for businesses, and now building small, fast browser tools whenever existing apps feel bloated. Lately I have been focused on clean frontend work, web performance, and going deeper into broader software and AI.
 
-## 📊 GitHub Statistics
+- **Portfolio & writing:** [chinmayjha.tech](https://chinmayjha.tech)
+- **How I build:** Plain HTML, CSS, and JavaScript when that is all a project needs, and React or Node.js when state and backend logic actually call for it.
+- **Availability:** Open to select freelance projects, collaborations, and developer roles.
+
+---
+
+### Selected Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://workout.chinmayjha.tech/"><strong>Workout Planner</strong></a> &nbsp;<code>Web App</code>
+      <br><br>
+      Customisable workout builder that opens straight in the browser with no app install, login, or paywall. Set time or reps per exercise, repeat rounds, and share plans in a link.
+      <br><br>
+      <a href="https://workout.chinmayjha.tech/">Live App ↗</a> &nbsp;&middot;&nbsp; <a href="https://github.com/chinmayjha/Workout-planner">Source</a> &nbsp;&middot;&nbsp; <a href="https://chinmayjha.tech/blog/build-a-workout-planner/">Build Notes</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://cadence.chinmayjha.tech/"><strong>Cadence</strong></a> &nbsp;<code>Offline Utility</code>
+      <br><br>
+      Stopwatch, countdown timer, and Pomodoro in one tab. Works offline and checks real timestamps so background tabs never throw off the clock. Zero dependencies.
+      <br><br>
+      <a href="https://cadence.chinmayjha.tech/">Live App ↗</a> &nbsp;&middot;&nbsp; <a href="https://github.com/chinmayjha/Cadence">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://chinmayjha.tech/LyricsCard/"><strong>Lyrics Card Creator</strong></a> &nbsp;<code>Creator Tool</code>
+      <br><br>
+      Pick a song, choose the lines you want, and download a clean shareable card with the title, artist, and album cover straight from your browser.
+      <br><br>
+      <a href="https://chinmayjha.tech/LyricsCard/">Live App ↗</a> &nbsp;&middot;&nbsp; <a href="https://github.com/chinmayjha/LyricsCard">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://sbhaskar.co.in/"><strong>CA Shivam Bhaskar</strong></a> &nbsp;<code>Client Website</code>
+      <br><br>
+      Designed and built the website for a Chartered Accountancy practice. Clean service layout, fast mobile loading, and solid technical SEO foundations.
+      <br><br>
+      <a href="https://sbhaskar.co.in/">Live Site ↗</a>
+    </td>
+  </tr>
+</table>
+
+<sub><strong>Smaller experiments:</strong> <a href="https://chinmayjha.tech/Weather-App/">Weather App</a> &middot; <a href="https://chinmayjha.tech/Live-time/">World Clock</a> &middot; <a href="https://chinmayjha.tech/Random-Number-Generator/">Random Number Generator</a> &middot; <a href="https://chinmayjha.tech/Fan-Simulator-Game/">Fan Simulator</a> &middot; <a href="https://codepen.io/itschinmayjha">CodePen</a></sub>
+
+---
+
+### Latest Writing
+
+<!-- BLOG-POST-LIST:START -->
+- [How I Built a Workout Planner That Doesn't Need an App](https://chinmayjha.tech/blog/build-a-workout-planner/) (Dec 10, 2026)
+- [Plain HTML, CSS and JS in 2027: When You Don't Need a Framework](https://chinmayjha.tech/blog/plain-html-css-js-2027/) (Dec 08, 2026)
+- [Freelancing as a Teenager: What Clients Actually Want](https://chinmayjha.tech/blog/freelancing-as-a-teenager/) (Dec 05, 2026)
+- [How to Start Web Development in 2027, Step by Step](https://chinmayjha.tech/blog/start-web-development-2027/) (Dec 02, 2026)
+- [How to Study Without Burning Out](https://chinmayjha.tech/blog/study-without-burning-out/) (Nov 28, 2026)
+<!-- BLOG-POST-LIST:END -->
+
+<sub><a href="https://chinmayjha.tech/blog/">Read all posts →</a> &nbsp;&middot;&nbsp; <a href="https://chinmayjha.tech/blog/feed.xml">RSS Feed</a></sub>
+
+---
+
+### Toolkit
 
 <div align="center">
-  
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=chinmayjha&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=6366f1&icon_color=6366f1&text_color=c9d1d9&count_private=true" alt="GitHub Stats"/>
-<img width="49%" src="https://streak-stats.demolab.com/?user=chinmayjha&theme=tokyonight&hide_border=true&background=1a1b27&ring=6366f1&fire=6366f1&currStreakLabel=6366f1" alt="GitHub Streak"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chinmayjha&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=6366f1&text_color=c9d1d9&langs_count=8" alt="Top Languages"/>
-<img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=chinmayjha&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=6366f1&line=6366f1&point=c9d1d9" alt="Activity Graph"/>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,nodejs,mongodb,mysql,git,github,vscode,figma,vercel&perline=7&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,nodejs,mongodb,mysql,git,github,vscode,figma,vercel&perline=7&theme=light">
+    <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,nodejs,mongodb,mysql,git,github,vscode,figma,vercel&perline=7&theme=dark" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Bootstrap, Node.js, MongoDB, MySQL, Git, GitHub, VS Code, Figma, Vercel">
+  </picture>
 </div>
 
-## 🏆 GitHub Trophies
+---
 
-<div align="center">
-  
-[![trophy](https://github-profile-trophy.vercel.app/?username=chinmayjha&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
-## 🎯 Current Focus
-
-```mermaid
-mindmap
-  root((Chinmay))
-    Web Development
-      Frontend
-        React
-        Tailwind CSS
-        Modern UI/UX
-      Backend
-        Node.js
-        APIs
-        Database Design
-    Learning
-      Advanced JavaScript
-      TypeScript
-      Cloud Services
-    Projects
-      Open Source
-      Personal Portfolio
-      Innovative Ideas
-    Goals
-      Build Amazing Projects
-      Contribute to Community
-      Master Full Stack
-```
-
-## 🤝 Let's Connect!
+### Activity & Music
 
 <div align="center">
 
-I'm always excited to connect with fellow developers, collaborate on projects, or just have a chat about technology and innovation!
+<a href="https://github.com/chinmayjha">
+  <img height="168" src="https://github-readme-stats.vercel.app/api?username=chinmayjha&show_icons=true&count_private=true&bg_color=0e1730&title_color=e6b04a&icon_color=a7c3df&text_color=f4f6fa&border_color=223057&border_radius=12" alt="Chinmay Jha GitHub Stats">
+</a>
+&nbsp;
+<a href="https://github.com/chinmayjha">
+  <img height="168" src="https://streak-stats.demolab.com/?user=chinmayjha&background=0E1730&border=223057&border_radius=12&ring=E6B04A&fire=B01E2F&currStreakLabel=E6B04A&sideLabels=A7C3DF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A6B2CC&stroke=223057" alt="Chinmay Jha GitHub Streak">
+</a>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Website-chinmayjha.github.io-6366F1?style=for-the-badge)](https://chinmayjha.github.io)
-[![Email](https://img.shields.io/badge/📧_Email-chinmayjha2021@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chinmayjha2021@gmail.com)
-[![Twitter](https://img.shields.io/badge/🐦_Twitter-@itschinmayjha-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/itschinmayjha)
-[![Telegram](https://img.shields.io/badge/✈️_Telegram-@chinmayjha-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/chinmayjha)
-[![CodePen](https://img.shields.io/badge/✏️_CodePen-itschinmayjha-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/itschinmayjha)
+<br><br>
 
-### ☕ Support My Work
+<a href="https://github.com/chinmayjha">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=chinmayjha&bg_color=0e1730&color=a7c3df&line=e6b04a&point=ffffff&area=true&area_color=e6b04a&border_color=223057&radius=12&custom_title=Contribution%20Activity" alt="Chinmay Jha Contribution Graph">
+</a>
 
-If you like what I do and want to support my work, consider buying me a coffee!
+<br><br>
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-☕_Support_My_Work-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/chinmayjha)
+<a href="https://open.spotify.com/user/31e53lkwnl43mzymv42vudlewfmy">
+  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31e53lkwnl43mzymv42vudlewfmy&cover_image=true&theme=novatorem&show_offline=true&background_color=0e1730&interchange=true" alt="Spotify Now Playing">
+</a>
 
 </div>
 
 ---
 
 <div align="center">
-  
-### 💭 Quote of the Day
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<a href="https://buymeacoffee.com/chinmayjha"><img src="https://img.shields.io/badge/Support_My_Tools-Buy_Me_a_Coffee-E6B04A?style=for-the-badge&logo=buy-me-a-coffee&logoColor=0E1730" alt="Buy Me a Coffee"></a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=chinmayjha&label=Profile+Views&color=0e1730&style=for-the-badge" alt="Profile Views">
 
-### 🎵 Now Playing
+<br><br>
 
-[![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=31e53lkwnl43mzymv42vudlewfmy&cover_image=true&theme=novatorem&show_offline=true&background_color=000000&interchange=true)](https://open.spotify.com/user/31e53lkwnl43mzymv42vudlewfmy)
-
-<p>
-  <em>"The best way to predict the future is to create it."</em>
-</p>
-
----
-
-**Made with ♥ by Chinmay**
+<sub>Made with ♥ by <a href="https://chinmayjha.tech">Chinmay Jha</a></sub>
 
 </div>
