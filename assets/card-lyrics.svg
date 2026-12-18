@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="320" viewBox="0 0 580 320" role="img" aria-labelledby="title desc">
+  <title id="title">Lyrics Card Creator | Shareable Lyric Card Tool by Chinmay Jha</title>
+  <desc id="desc">Pick a song, choose the lines you want, and export a clean lyric image card straight from your browser.</desc>
+  <defs>
+    <pattern id="lc-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0e1730" stroke-opacity="0.065" stroke-width="1" />
+    </pattern>
+    <linearGradient id="lc-art" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2f3dff" />
+      <stop offset="100%" stop-color="#b01e2f" />
+    </linearGradient>
+    <clipPath id="lc-clip">
+      <rect width="580" height="320" rx="20" />
+    </clipPath>
+    <style>
+      .lc-caret {
+        animation: caretBlink 1.15s steps(2, start) infinite;
+      }
+      @keyframes caretBlink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .lc-caret { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#lc-clip)">
+    
+    <rect width="580" height="320" fill="#a7c3df" />
+    <rect width="580" height="320" fill="url(#lc-grid)" />
+    <rect x="1" y="1" width="578" height="318" rx="19" fill="none" stroke="#0e1730" stroke-opacity="0.16" stroke-width="2" />
+
+    
+    <rect x="28" y="28" width="166" height="24" rx="12" fill="#0e1730" />
+    <text x="111" y="44" text-anchor="middle" fill="#a7c3df" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.9">CREATOR TOOL · LIVE</text>
+
+    <text x="28" y="96" fill="#0e1730" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-1">Lyrics Card</text>
+    <text x="28" y="134" fill="#0e1730" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-1">Creator</text>
+
+    <text x="28" y="168" fill="#0e1730" fill-opacity="0.86" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Pick a song, choose the lines</text>
+    <text x="28" y="188" fill="#0e1730" fill-opacity="0.86" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">you want, and export a clean</text>
+    <text x="28" y="208" fill="#0e1730" fill-opacity="0.86" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">image card ready to share.</text>
+
+    <text x="28" y="236" fill="#b01e2f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">CUSTOM THEMES · INSTANT PNG</text>
+
+    
+    <rect x="28" y="256" width="244" height="36" rx="18" fill="#0e1730" />
+    <text x="150" y="279" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">chinmayjha.tech/LyricsCard ↗</text>
+
+    
+    <rect x="294" y="24" width="260" height="272" rx="16" fill="#0e1730" stroke="#223057" stroke-width="1.5" />
+
+    
+    <text x="310" y="47" fill="#a6b2cc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.9">LIVE PREVIEW</text>
+    <circle cx="502" cy="43" r="5.5" fill="#282828" stroke="#e6b04a" stroke-width="1.8" />
+    <circle cx="518" cy="43" r="4.8" fill="#b01e2f" />
+    <circle cx="533" cy="43" r="4.8" fill="#a7c3df" />
+
+    
+    <rect x="308" y="62" width="232" height="164" rx="13" fill="#282828" stroke="#3c3c3c" stroke-width="1" />
+
+    
+    <rect x="322" y="76" width="38" height="38" rx="7" fill="url(#lc-art)" />
+    <circle cx="341" cy="95" r="9" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6" />
+    <circle cx="341" cy="95" r="2.6" fill="#ffffff" fill-opacity="0.8" />
+
+    <text x="370" y="92" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Song title</text>
+    <text x="370" y="108" fill="#a8b0c2" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Artist name</text>
+
+    
+    <text x="322" y="142" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Your favourite lyric goes</text>
+    <text x="322" y="162" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">here, and the next line</text>
+    <text x="322" y="182" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">follows it.</text>
+    <rect x="393" y="170" width="2" height="14" rx="1" fill="#e6b04a" class="lc-caret" />
+
+    
+    <text x="526" y="213" text-anchor="end" fill="#9ba3b4" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">Made by chinmayjha.tech</text>
+
+    
+    <rect x="308" y="238" width="232" height="42" rx="11" fill="#e6b04a" />
+    <text x="424" y="264" text-anchor="middle" fill="#0e1730" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800">Export Card PNG ↓</text>
+  </g>
+</svg>
