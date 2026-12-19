@@ -130,12 +130,11 @@ Started coding at 11 during the 2020 lockdown. First it was simple web pages and
 
 ### Latest Writing
 
-<!-- BLOG-POST-LIST:START -->
-- [How I Built a Workout Planner That Doesn't Need an App](https://chinmayjha.tech/blog/build-a-workout-planner/) (Dec 10, 2026)
-- [Plain HTML, CSS and JS in 2027: When You Don't Need a Framework](https://chinmayjha.tech/blog/plain-html-css-js-2027/) (Dec 08, 2026)
-- [Freelancing as a Teenager: What Clients Actually Want](https://chinmayjha.tech/blog/freelancing-as-a-teenager/) (Dec 05, 2026)
-- [How to Start Web Development in 2027, Step by Step](https://chinmayjha.tech/blog/start-web-development-2027/) (Dec 02, 2026)
-- [How to Study Without Burning Out](https://chinmayjha.tech/blog/study-without-burning-out/) (Nov 28, 2026)
+<!-- BLOG-POST-LIST:START -->- [How I Built a Workout Planner That Doesn&#39;t Need an App](https://chinmayjha.tech/blog/build-a-workout-planner/) (Dec 09, 2026)
+- [Plain HTML, CSS and JS in 2027: When You Don&#39;t Need a Framework](https://chinmayjha.tech/blog/plain-html-css-js-2027/) (Dec 07, 2026)
+- [Freelancing as a Teenager: What Clients Actually Want](https://chinmayjha.tech/blog/freelancing-as-a-teenager/) (Dec 04, 2026)
+- [How to Start Web Development in 2027, Step by Step](https://chinmayjha.tech/blog/start-web-development-2027/) (Dec 01, 2026)
+- [How to Study Without Burning Out](https://chinmayjha.tech/blog/study-without-burning-out/) (Nov 27, 2026)
 <!-- BLOG-POST-LIST:END -->
 
 <sub><a href="https://chinmayjha.tech/blog/">Read all posts &#8594;</a> &nbsp;&middot;&nbsp; <a href="https://chinmayjha.tech/blog/feed.xml">RSS Feed</a></sub>
